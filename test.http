@@ -1,0 +1,33 @@
+### creer USER (POST) , a copier coller dans postman dans : Body > raw (selectionner JSON) 
+POST http://localhost:4000/users
+Content-Type: application/json
+###partie à copier coller : 
+{
+  "username": "Quentin",
+  "firstname": "Quentin",
+  "lastname": "Mateus",
+  "birthday": "2005-02-17",
+  "age": 20
+}
+
+### obtenir tous les USERS
+GET http://localhost:4000/users
+
+### GET ONE USER 1 = a id , mais il peut varier quand on crée un nouvel user
+GET http://localhost:4000/users/1
+
+### update USER
+PUT http://localhost:4000/users/1
+Content-Type: application/json
+
+{
+  "username": "Quentin",
+  "firstname": "Quentin",
+  "lastname": "Mateus",
+  "birthday": "2006-12-27",
+  "age": 19
+}
+
+
+### delete USER
+DELETE http://localhost:4000/users/1

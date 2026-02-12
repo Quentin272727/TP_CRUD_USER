@@ -1,0 +1,9 @@
+{
+  "name": "b1-mtp-express",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "node dist/Server.js"
+  }
+}
