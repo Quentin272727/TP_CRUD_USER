@@ -1,9 +1,21 @@
 {
   "name": "b1-mtp-express",
   "version": "1.0.0",
-  "main": "server.js",
+  "main": "dist/Server.js",
   "scripts": {
     "build": "tsc",
-    "dev": "node dist/Server.js"
+    "dev": "ts-node Server.ts"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express": "^5.2.1",
+    "mysql2": "^3.18.2"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.3.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
   }
 }
